@@ -5,6 +5,12 @@
 
 LLM Wiki Coding Harness 是一种轻量化的 code agent 开发范式。
 
+## 灵感来源
+
+本项目受到 [Andrej Karpathy 的 llm-wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) 启发。原始思路强调让 LLM 持续维护一个可积累、可交叉引用的 Markdown 知识库，而不是在每次提问时重新从原始文档中拼接答案。
+
+本项目将这一思路应用到软件项目开发中。docs 中的 Markdown 文档维护项目的长期行为，code agent 负责在任务之间持续更新这些文档，并让文档、代码和测试保持一致。
+
 它不绑定编程语言、框架、测试工具或部署平台。它只建立一个稳定的工作约定：
 
 - 项目长期行为维护在 docs 文件夹中
@@ -236,4 +242,5 @@ code agent 的默认检索顺序是：
 完整的可执行规则位于 AGENTS.md。
 
 README 负责说明如何开始使用。AGENTS.md 负责约束 code agent 如何工作。两者分工明确，可以避免同一套规则在多个文件中重复维护。
+
 
